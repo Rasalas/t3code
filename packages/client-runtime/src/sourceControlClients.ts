@@ -24,6 +24,7 @@ export {
   type ChangeRequestTerminology,
   type HostAccountChoice,
   type HostCredentialSettings,
+  type ImageAttributes,
   type ParsedChangeRequestUrl,
   type ReferenceAutolink,
   type SourceControlAppSignIn,
